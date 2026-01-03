@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Explorer | Gold Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-black text-white min-h-screen font-sans">
+
+    <div class="container mx-auto px-4 py-10 max-w-4xl">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-[#D4AF37] mb-2">GitHub User Explorer</h1>
+            <p class="text-gray-400">Discover developers and their work</p>
+        </header>
+
+        <div class="flex flex-col md:flex-row gap-4 mb-10">
+            <input type="text" id="userInput" placeholder="Enter GitHub username..." 
+                class="flex-1 bg-[#1a1a1a] border-2 border-[#D4AF37] rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-[#FFD700] transition-all">
+            <button id="searchBtn" 
+                class="bg-[#D4AF37] hover:bg-[#FFD700] text-black font-bold py-3 px-8 rounded-lg transition-colors duration-300">
+                Search
+            </button>
+        </div>
+
+        <div id="resultArea" class="hidden">
+            <div id="profileCard" class="bg-[#111] border border-[#D4AF37]/30 rounded-xl p-6 mb-8 flex flex-col md:flex-row items-center gap-8">
+                </div>
+
+            <h2 class="text-2xl font-semibold text-[#D4AF37] mb-6 border-b border-[#D4AF37] pb-2">Public Repositories</h2>
+            <div id="reposGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                </div>
+        </div>
+
+        <div id="statusMessage" class="text-center text-xl mt-10"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
